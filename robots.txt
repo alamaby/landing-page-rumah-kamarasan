@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dijual-rumah-kamarasan-bandung.vercel.app/sitemap.xml
